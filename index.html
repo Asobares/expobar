@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EXPOBAR FEST 2026 — El festival de la industria nocturna y gastronómica</title>
+<meta name="description" content="24 y 25 de noviembre en Bogotá (Theatron) + 26 de noviembre en Armenia. 3 días, 100+ marcas, 150 speakers, escenarios, gastronomía, mixología, música. Inscripción sin costo.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,400;1,9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ========= NAV ========= -->
+<nav class="nav" id="nav">
+  <button class="nav-burger" id="navBurger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-links">
+    <a href="#fest">El Fest</a>
+    <a href="#experiencias">Experiencias</a>
+    <a href="#audience">Quién va</a>
+    <a href="#ubicacion">Ciudades</a>
+    <a href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener" class="nav-cta">Inscríbete →</a>
+  </div>
+</nav>
+
+<!-- ========= HERO ========= -->
+<header class="hero" id="top">
+  <div class="hero-bg-photos" aria-hidden="true">
+    <div class="hero-bg-photo" style="background-image:url('imagenes/DSC01237.jpg')"></div>
+  </div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="hero-title-wrap">
+    <img src="imagenes/Logo-expobar.png" alt="Expobar Fest 2026" class="hero-logo">
+  </div>
+
+  <div class="hero-meta">
+    <div class="hero-meta-item">
+      <span class="mono-label">Bogotá</span>
+      <span class="hero-meta-item-value">
+        24 · 25 NOV
+        <small>Sede principal · Theatron</small>
+      </span>
+    </div>
+    <div class="hero-meta-item">
+      <span class="mono-label">Armenia</span>
+      <span class="hero-meta-item-value">
+        26 NOV
+        <small>Cierre · Quindío</small>
+      </span>
+    </div>
+    <div class="hero-meta-item">
+      <span class="mono-label">Formato</span>
+      <span class="hero-meta-item-value">
+        3 DÍAS
+        <small>2 ciudades · 7 escenarios</small>
+      </span>
+    </div>
+    <div class="hero-meta-cta">
+      <a href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener" class="btn">
+        Inscríbete sin costo
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ========= MARQUEE ========= -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>BARES <span class="star">✦</span> RESTAURANTES <span class="star">✦</span> COCTELERÍA <span class="star">✦</span> DJs <span class="star">✦</span> GASTRONOMÍA <span class="star">✦</span> MÚSICA <span class="star">✦</span> NETWORKING <span class="star">✦</span> 100+ MARCAS <span class="star">✦</span> 150 SPEAKERS <span class="star">✦</span></span>
+    <span aria-hidden="true">BARES <span class="star">✦</span> RESTAURANTES <span class="star">✦</span> COCTELERÍA <span class="star">✦</span> DJs <span class="star">✦</span> GASTRONOMÍA <span class="star">✦</span> MÚSICA <span class="star">✦</span> NETWORKING <span class="star">✦</span> 100+ MARCAS <span class="star">✦</span> 150 SPEAKERS <span class="star">✦</span></span>
+  </div>
+</div>
+
+<!-- ========= COUNTDOWN ========= -->
+<section class="countdown-section">
+  <span class="mono-label countdown-label">Faltan para abrir las puertas en Bogotá</span>
+  <div class="countdown" id="countdown">
+    <div class="countdown-block">
+      <span class="countdown-num" id="cd-days">000</span>
+      <span class="countdown-unit">Días</span>
+    </div>
+    <span class="countdown-divider">:</span>
+    <div class="countdown-block">
+      <span class="countdown-num" id="cd-hours">00</span>
+      <span class="countdown-unit">Horas</span>
+    </div>
+    <span class="countdown-divider">:</span>
+    <div class="countdown-block">
+      <span class="countdown-num" id="cd-mins">00</span>
+      <span class="countdown-unit">Minutos</span>
+    </div>
+    <span class="countdown-divider">:</span>
+    <div class="countdown-block">
+      <span class="countdown-num" id="cd-secs">00</span>
+      <span class="countdown-unit">Segundos</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========= INTRO ========= -->
+<section class="intro" id="fest">
+  <div class="intro-grid">
+    <div class="reveal">
+      <span class="mono-label intro-eyebrow">Qué es el fest</span>
+      <h2 class="display intro-title">
+        El encuentro<br>de toda la<br><em>industria nocturna</em><br>+ gastronómica.
+      </h2>
+    </div>
+    <div class="intro-body reveal">
+      <p>Desde 2014, <strong>Expobar</strong> reúne a empresarios, líderes y referentes del gastroentretenimiento en Colombia. Para 2026 evolucionamos: dejamos de ser una feria para convertirnos en un <strong>festival</strong> de tres días, dos ciudades y una vibra que mezcla música, sabor, negocio y noche.</p>
+      <p>Una agenda cuidada para que cada bar, restaurante, gastrobar y discoteca encuentre la chispa que necesita su negocio: nuevos proveedores, conversaciones con la industria, talento por descubrir y formación para profesionalizar el equipo.</p>
+      <p style="font-family:'Anton',sans-serif;font-size:1.4rem;text-transform:uppercase;color:var(--coral);letter-spacing:.02em;line-height:1">Liderado por Asobares Colombia → 3.500 establecimientos · 18 departamentos.</p>
+    </div>
+  </div>
+
+  <div class="intro-pillars reveal">
+    <div class="intro-pillar">
+      <span class="intro-pillar-num">01</span>
+      <h3 class="intro-pillar-title">Feria comercial</h3>
+      <p class="intro-pillar-desc">Showroom de proveedores, marcas, artistas y emprendedores con lo último para tu operación.</p>
+    </div>
+    <div class="intro-pillar">
+      <span class="intro-pillar-num">02</span>
+      <h3 class="intro-pillar-title">Congreso</h3>
+      <p class="intro-pillar-desc">Ponencias y conversaciones con protagonistas de los sectores público y privado.</p>
+    </div>
+    <div class="intro-pillar">
+      <span class="intro-pillar-num">03</span>
+      <h3 class="intro-pillar-title">Agenda académica</h3>
+      <p class="intro-pillar-desc">Formación y certificación del talento para profesionalizar el RRHH del sector.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========= STATS ========= -->
+<section class="stats">
+  <div class="stats-inner">
+    <div class="stat reveal">
+      <div class="stat-num">36K+</div>
+      <div class="stat-label">Asistentes en <em>10 ediciones</em></div>
+    </div>
+    <div class="stat reveal">
+      <div class="stat-num">100+</div>
+      <div class="stat-label">Marcas <em>participando</em> cada año</div>
+    </div>
+    <div class="stat reveal">
+      <div class="stat-num">150</div>
+      <div class="stat-label">Speakers <em>nacionales</em> + internacionales</div>
+    </div>
+    <div class="stat reveal">
+      <div class="stat-num">3</div>
+      <div class="stat-label">Días, <em>2 ciudades</em>, una sola industria</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= MOMENTS / PHOTO GRID ========= -->
+<section class="moments">
+  <div class="moments-inner">
+    <div class="moments-label reveal">
+      <span class="mono-label">Ediciones anteriores</span>
+      <h2 class="display moments-title">Así se<br>vive el<br><em>fest.</em></h2>
+    </div>
+    <p class="moments-sub reveal">Más de 10 ediciones capturadas en cada imagen. Música, coctelería, industria y comunidad en un solo recinto.</p>
+  </div>
+  <div class="moments-grid">
+    <div class="moment-img" style="background-image:url('imagenes/DSC07109.jpg')"></div>
+    <div class="moment-img" style="background-image:url('imagenes/DSC09644.jpg')"></div>
+    <div class="moment-img" style="background-image:url('imagenes/DSC01297.jpg')"></div>
+    <div class="moment-img m-wide" style="background-image:url('imagenes/DSC00817.jpg')"></div>
+    <div class="moment-img" style="background-image:url('imagenes/DSC06697.jpg')"></div>
+    <div class="moment-img" style="background-image:url('imagenes/DSC09149.jpg')"></div>
+    <div class="moment-img m-wide" style="background-image:url('imagenes/DSC01237.jpg')"></div>
+  </div>
+</section>
+
+<!-- ========= EXPERIENCIAS / LINEUP ========= -->
+<section class="experiencias" id="experiencias">
+  <div class="exp-header reveal">
+    <h2 class="display">El<br>line-up <em>2026</em></h2>
+    <p>Siete escenarios donde se mezcla la cocina creativa, la mixología, la música en vivo, los DJs, el liderazgo empresarial y la cultura cervecera. Una experiencia continua, no una agenda fragmentada.</p>
+  </div>
+
+  <div class="exp-list">
+    <a class="exp-item" href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener">
+      <span class="exp-num">01 / Stage</span>
+      <h3 class="display exp-name">Stage <em>Principal</em></h3>
+      <p class="exp-desc">El escenario imponente que reúne speakers internacionales, showcases y los momentos icónicos del festival. Apertura, inspiración e historia.</p>
+      <span class="exp-arrow">→</span>
+    </a>
+    <a class="exp-item" href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener">
+      <span class="exp-num">02 / Música</span>
+      <h3 class="display exp-name">Área <em>en vivo</em> Lab</h3>
+      <p class="exp-desc">Showcases, bandas en vivo y nuevas tendencias sonoras junto al Clúster de Música de la Cámara de Comercio de Bogotá.</p>
+      <span class="exp-arrow">→</span>
+    </a>
+    <a class="exp-item" href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener">
+      <span class="exp-num">03 / Cocina</span>
+      <h3 class="display exp-name">Círculo <em>Gastro</em></h3>
+      <p class="exp-desc">Laboratorio gastronómico donde cocineros comparten experiencias sensoriales y empresarios llevan sus negocios al siguiente nivel.</p>
+      <span class="exp-arrow">→</span>
+    </a>
+    <a class="exp-item" href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener">
+      <span class="exp-num">04 / DJ</span>
+      <h3 class="display exp-name">Expo <em>DJ</em></h3>
+      <p class="exp-desc">La cumbre del talento, la tecnología y el networking de la escena DJ: marcas, escuelas y artistas redefiniendo el arte de mezclar.</p>
+      <span class="exp-arrow">→</span>
+    </a>
+    <a class="exp-item" href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener">
+      <span class="exp-num">05 / Bar</span>
+      <h3 class="display exp-name">Mix <em>&amp; Shake</em></h3>
+      <p class="exp-desc">El arte de beber reinventado. Bartenders, mixólogos y marcas con propuestas audaces, sostenibles y sensoriales con insumos locales.</p>
+      <span class="exp-arrow">→</span>
+    </a>
+    <a class="exp-item" href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener">
+      <span class="exp-num">06 / Cerveza</span>
+      <h3 class="display exp-name">Bazar <em>Cervecero</em></h3>
+      <p class="exp-desc">Cultura cervecera en estado puro. Cervezas artesanales que cuentan historias desde la malta y el lúpulo. Aquí se brinda con identidad.</p>
+      <span class="exp-arrow">→</span>
+    </a>
+    <a class="exp-item" href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener">
+      <span class="exp-num">07 / Liderazgo</span>
+      <h3 class="display exp-name">CEO <em>Summit</em></h3>
+      <p class="exp-desc">Cumbre exclusiva con los 50 empresarios más influyentes del sector nocturno, gastronómico y del entretenimiento en Colombia.</p>
+      <span class="exp-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- ========= 2026 PILLARS ========= -->
+<section class="pillars-2026">
+  <div class="p2026-header reveal">
+    <span class="mono-label p2026-eyebrow">Edición 2026</span>
+    <h2 class="display">Esto es lo que<br>ofrece <em>el fest</em><br>este año.</h2>
+  </div>
+
+  <div class="p2026-grid reveal">
+    <div class="p2026-card">
+      <span class="p2026-icon">⌘</span>
+      <h3 class="p2026-card-title">Feria comercial</h3>
+      <p class="p2026-card-desc">Showroom completo de proveedores, marcas emergentes, artistas y emprendedores con lo nuevo para tu negocio.</p>
+    </div>
+    <div class="p2026-card">
+      <span class="p2026-icon">✦</span>
+      <h3 class="p2026-card-title">Congreso</h3>
+      <p class="p2026-card-desc">Conversaciones con protagonistas de los sectores público y privado. Las decisiones del sector se piensan acá.</p>
+    </div>
+    <div class="p2026-card">
+      <span class="p2026-icon">◎</span>
+      <h3 class="p2026-card-title">Agenda académica</h3>
+      <p class="p2026-card-desc">Formación y certificación para profesionalizar al equipo: del bartender al gerente operativo.</p>
+    </div>
+    <div class="p2026-card">
+      <span class="p2026-icon">▲</span>
+      <h3 class="p2026-card-title">7 escenarios</h3>
+      <p class="p2026-card-desc">Stage Principal, Círculo Gastro, ExpoDJ, Mix & Shake, Beer Lounge, Área en Vivo y CEO Summit.</p>
+    </div>
+  </div>
+</section>
+
+<div class="star-divider">✦ &nbsp; ✦ &nbsp; ✦ &nbsp; ✦ &nbsp; ✦</div>
+
+<!-- ========= GALLERY ========= -->
+<section class="gallery" aria-label="Galería de ediciones anteriores">
+  <div class="gallery-track">
+    <div class="gallery-img" style="background-image:url('imagenes/DSC00894.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC07109.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC09119.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC01237.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC09644.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC08771.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC01297.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC00817.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC06697.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC09149.jpg')"></div>
+    <!-- Duplicado para loop infinito -->
+    <div class="gallery-img" style="background-image:url('imagenes/DSC00894.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC07109.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC09119.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC01237.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC09644.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC08771.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC01297.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC00817.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC06697.jpg')"></div>
+    <div class="gallery-img" style="background-image:url('imagenes/DSC09149.jpg')"></div>
+  </div>
+</section>
+
+<!-- ========= AUDIENCE ========= -->
+<section class="audience" id="audience">
+  <div class="audience-inner">
+    <div class="reveal">
+      <span class="mono-label audience-eyebrow">Quién asiste</span>
+      <h2 class="display audience-title">Una <em>audiencia</em><br>que decide,<br>compra y manda.</h2>
+      <p class="audience-text">El 72% de los asistentes son tomadores de decisión: dueños, gerentes y staff con poder de compra. El resto, el ecosistema completo: artistas, organizadores, agencias, academia. Todos en un mismo recinto durante tres días.</p>
+    </div>
+
+    <div class="audience-bars reveal" id="audienceBars">
+      <div class="aud-bar-row">
+        <span class="aud-percent">38<small style="font-size:.5em">%</small></span>
+        <div class="aud-detail">
+          <div class="aud-bar-track"><div class="aud-bar-fill" data-w="38"></div></div>
+          <span class="aud-label">Personal directivo</span>
+        </div>
+      </div>
+      <div class="aud-bar-row">
+        <span class="aud-percent">34<small style="font-size:.5em">%</small></span>
+        <div class="aud-detail">
+          <div class="aud-bar-track"><div class="aud-bar-fill" data-w="34"></div></div>
+          <span class="aud-label">Staff operativo</span>
+        </div>
+      </div>
+      <div class="aud-bar-row">
+        <span class="aud-percent">12<small style="font-size:.5em">%</small></span>
+        <div class="aud-detail">
+          <div class="aud-bar-track"><div class="aud-bar-fill" data-w="12"></div></div>
+          <span class="aud-label">Agencias de viajes, operadores turísticos y entidades públicas</span>
+        </div>
+      </div>
+      <div class="aud-bar-row">
+        <span class="aud-percent">12<small style="font-size:.5em">%</small></span>
+        <div class="aud-detail">
+          <div class="aud-bar-track"><div class="aud-bar-fill" data-w="12"></div></div>
+          <span class="aud-label">Artistas, DJs, managers y organizadores de eventos</span>
+        </div>
+      </div>
+      <div class="aud-bar-row">
+        <span class="aud-percent">4<small style="font-size:.5em">%</small></span>
+        <div class="aud-detail">
+          <div class="aud-bar-track"><div class="aud-bar-fill" data-w="4"></div></div>
+          <span class="aud-label">Académicos, universidades y estudiantes del sector</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= LOCATIONS ========= -->
+<section class="locations" id="ubicacion">
+  <div class="loc-header reveal">
+    <span class="mono-label loc-eyebrow">Dónde</span>
+    <h2 class="display loc-title">Dos ciudades.<br><em>Tres días.</em><br>Un solo festival.</h2>
+  </div>
+
+  <div class="loc-grid reveal">
+    <div class="loc-card loc-card-bg" style="background-image:url('imagenes/bogota.jpg')">
+      <span class="loc-day">Sede principal · Días 1 y 2</span>
+      <h3 class="loc-city">Bogotá</h3>
+      <p class="loc-venue">Theatron de Película</p>
+      <div class="loc-dates">
+        <span class="loc-num-day">24</span><span>·</span><span class="loc-num-day">25</span>
+        <span>de noviembre 2026</span>
+      </div>
+    </div>
+    <div class="loc-card loc-card-bg" style="background-image:url('imagenes/armenia.jpg')">
+      <span class="loc-day">Cierre · Día 3</span>
+      <h3 class="loc-city">Armenia</h3>
+      <p class="loc-venue">Quindío · Eje cafetero</p>
+      <div class="loc-dates">
+        <span class="loc-num-day">26</span>
+        <span>de noviembre 2026</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= VIDEO ========= -->
+<section class="video-section">
+  <div class="video-inner">
+    <div class="video-header reveal">
+      <h3>Así se vivió<br><em>la última edición</em></h3>
+      <a href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener" class="btn btn-amber">Quiero estar en 2026 →</a>
+    </div>
+    <div class="video-wrap reveal">
+      <iframe src="https://www.youtube-nocookie.com/embed/ef3yW5NIShE?rel=0&modestbranding=1" title="Resumen Expobar" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ========= HISTORY ========= -->
+<section class="history">
+  <div class="history-inner">
+    <div class="history-header reveal">
+      <h2 class="display">10 ediciones<br><em>haciendo historia.</em></h2>
+      <p>De 1.212 asistentes en 2014 a más de 6.283 en la última edición. Cada año el festival se hace más grande, más nacional y más relevante para la industria. Estos son los números.</p>
+    </div>
+
+    <div class="history-grid reveal">
+      <div class="history-year">
+        <span class="h-year-num">2014</span>
+        <div>
+          <div class="h-year-attendees">1.212</div>
+          <span class="h-year-label">Bogotá</span>
+        </div>
+      </div>
+      <div class="history-year">
+        <span class="h-year-num">2015</span>
+        <div>
+          <div class="h-year-attendees">2.321</div>
+          <span class="h-year-label">Bogotá</span>
+        </div>
+      </div>
+      <div class="history-year">
+        <span class="h-year-num">2016</span>
+        <div>
+          <div class="h-year-attendees">3.000</div>
+          <span class="h-year-label">Bogotá</span>
+        </div>
+      </div>
+      <div class="history-year">
+        <span class="h-year-num">2017</span>
+        <div>
+          <div class="h-year-attendees">3.000</div>
+          <span class="h-year-label">Bogotá</span>
+        </div>
+      </div>
+      <div class="history-year">
+        <span class="h-year-num">2018</span>
+        <div>
+          <div class="h-year-attendees">4.211</div>
+          <span class="h-year-label">Bogotá</span>
+        </div>
+      </div>
+      <div class="history-year">
+        <span class="h-year-num">2019</span>
+        <div>
+          <div class="h-year-attendees">4.665</div>
+          <span class="h-year-label">Bogotá · Cartagena</span>
+        </div>
+      </div>
+      <div class="history-year">
+        <span class="h-year-num">2021</span>
+        <div>
+          <div class="h-year-attendees">3.085</div>
+          <span class="h-year-label">Bogotá</span>
+        </div>
+      </div>
+      <div class="history-year">
+        <span class="h-year-num">2022</span>
+        <div>
+          <div class="h-year-attendees">1.231</div>
+          <span class="h-year-label">Bogotá · Barranca</span>
+        </div>
+      </div>
+      <div class="history-year">
+        <span class="h-year-num">2023</span>
+        <div>
+          <div class="h-year-attendees">4.025</div>
+          <span class="h-year-label">Bogotá · Cali</span>
+        </div>
+      </div>
+      <div class="history-year">
+        <span class="h-year-num">2024</span>
+        <div>
+          <div class="h-year-attendees">5.125</div>
+          <span class="h-year-label">Bogotá · Cartagena</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:60px;text-align:center" class="reveal">
+      <p style="font-family:'Fraunces',serif;font-style:italic;font-size:1.4rem;line-height:1.4;max-width:800px;margin:0 auto">2025 marcó nuestro récord histórico con <strong style="color:var(--coral);font-style:normal">6.283 asistentes</strong>. Para 2026 vamos por la cifra que rompa el techo otra vez.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========= CTA ========= -->
+<section class="cta-section" id="registro">
+  <div class="cta-inner">
+    <span class="mono-label cta-eyebrow">Tu cupo está esperando</span>
+    <h2 class="cta-title display">
+      Inscríbete.<br>
+      <em>Sin costo.</em><br>
+      Te esperamos.
+    </h2>
+    <p class="cta-sub">Reserva tu lugar en el festival más importante del sector nocturno y gastronómico de Colombia. Sin costo para profesionales del sector. Cupos limitados por sede.</p>
+    <div class="cta-buttons">
+      <a href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" class="btn cta-btn-main" target="_blank" rel="noopener">
+        Inscríbete sin costo →
+      </a>
+      <a href="https://wa.me/573104242383?text=Quiero%20m%C3%A1s%20informaci%C3%B3n%20de%20Expobar%20Fest%202026" class="btn cta-btn-secondary" target="_blank" rel="noopener">
+        Hablar por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========= FOOTER ========= -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <img src="imagenes/Logo-expobar.png" alt="Expobar Fest 2026" class="footer-logo">
+        <p class="footer-tag">El festival de la industria nocturna y gastronómica de Colombia. Liderado por Asobares Colombia.</p>
+      </div>
+      <div class="footer-col">
+        <h4>El Fest</h4>
+        <ul>
+          <li><a href="#fest">Qué es</a></li>
+          <li><a href="#experiencias">Experiencias</a></li>
+          <li><a href="#audience">Audiencia</a></li>
+          <li><a href="#ubicacion">Ciudades</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Para empresas</h4>
+        <ul>
+          <li><a href="https://wa.me/573104242383" target="_blank">Patrocinios</a></li>
+          <li><a href="https://wa.me/573104242383" target="_blank">Stand comercial</a></li>
+          <li><a href="https://wa.me/573104242383" target="_blank">Speaker / showcase</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/573104242383" target="_blank">+57 310 424 2383</a></li>
+          <li><a href="https://asobares.org" target="_blank">asobares.org</a></li>
+          <li><a href="mailto:info@feriaexpobar.com">info@feriaexpobar.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Asobares Colombia · Todos los derechos reservados</span>
+      <span>Bogotá / Armenia · Colombia</span>
+    </div>
+    <div class="footer-dev">
+      Desarrollado por <a href="https://vamosarayar.com/" target="_blank" rel="noopener">Rayar!</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://asobares.org/product/feria-expobar-bogota-24-y-25-de-noviembre/" target="_blank" rel="noopener" class="float-cta" id="floatCta">
+  ✦ Inscríbete sin costo →
+</a>
+
+<!-- ========= LIGHTBOX ========= -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">✕</button>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="">
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

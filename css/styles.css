@@ -1188,6 +1188,95 @@ body::before{
 }
 .reveal.in{opacity:1;transform:translateY(0)}
 
+/* ============ MODAL INSCRIPCIÓN ============ */
+.modal-overlay{
+  display:none;
+  position:fixed;inset:0;
+  z-index:8000;
+  background:rgba(0,0,0,.88);
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  animation:lbIn .25s ease;
+}
+.modal-overlay.open{display:flex}
+.modal-card{
+  background:var(--ink);
+  border:1px solid var(--line);
+  max-width:860px;width:100%;
+  padding:60px 50px 50px;
+  position:relative;
+  animation:lbScale .3s cubic-bezier(.2,.7,.2,1);
+}
+.modal-close{
+  position:absolute;top:20px;right:24px;
+  background:none;border:0;cursor:pointer;
+  color:var(--paper);font-size:1.4rem;line-height:1;
+  opacity:.5;transition:opacity .2s;
+}
+.modal-close:hover{opacity:1}
+.modal-eyebrow{
+  color:var(--coral);margin-bottom:16px;display:block;
+}
+.modal-title{
+  font-size:clamp(2rem,5vw,3.8rem);
+  line-height:.9;letter-spacing:-.02em;
+  margin-bottom:40px;
+}
+.modal-cities{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+.modal-city{
+  display:flex;flex-direction:column;gap:8px;
+  padding:32px 28px;
+  border:1px solid var(--line);
+  text-decoration:none;color:var(--paper);
+  position:relative;
+  transition:background .3s, border-color .3s;
+  cursor:pointer;
+}
+.modal-city:hover{
+  background:var(--coral);
+  border-color:var(--coral);
+}
+.modal-city-label{
+  font-family:'Archivo',sans-serif;
+  font-size:.7rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:.18em;
+  color:var(--coral);
+  transition:color .3s;
+}
+.modal-city:hover .modal-city-label{color:rgba(255,255,255,.8)}
+.modal-city-name{
+  font-family:'Anton',sans-serif;
+  font-size:clamp(2rem,4vw,3.2rem);
+  text-transform:uppercase;line-height:.9;
+  letter-spacing:-.01em;
+}
+.modal-city-venue{
+  font-family:'Fraunces',serif;
+  font-style:italic;font-size:1rem;
+  color:var(--amber);
+  transition:color .3s;
+}
+.modal-city:hover .modal-city-venue{color:#fff}
+.modal-city-dates{
+  font-family:'Anton',sans-serif;
+  font-size:1.4rem;margin-top:8px;
+}
+.modal-city-arrow{
+  font-size:1.6rem;
+  position:absolute;bottom:24px;right:24px;
+  transition:transform .3s;
+}
+.modal-city:hover .modal-city-arrow{transform:translateX(4px)}
+@media (max-width:600px){
+  .modal-card{padding:40px 24px 36px}
+  .modal-cities{grid-template-columns:1fr}
+}
+
 /* ============ LIGHTBOX ============ */
 .lightbox{
   display:none;

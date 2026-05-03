@@ -120,6 +120,37 @@
     );
   }
 
+  /* ============ MODAL INSCRIPCIÓN ============ */
+  const modalOverlay = document.getElementById('modalInscripcion');
+  const modalClose   = document.getElementById('modalClose');
+
+  function openModal() {
+    modalOverlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    modalOverlay.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  if (modalOverlay) {
+    document.querySelectorAll('a[href*="asobares.org/product/feria-expobar"]').forEach((link) => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        openModal();
+      });
+    });
+
+    modalClose.addEventListener('click', closeModal);
+    modalOverlay.addEventListener('click', (e) => {
+      if (e.target === modalOverlay) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+  }
+
   /* ============ LIGHTBOX ============ */
   const lightbox   = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightboxImg');
